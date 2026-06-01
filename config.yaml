@@ -1,0 +1,35 @@
+# ── DevTeam Configuration ──────────────────────────
+# Provider is set via LLM_PROVIDER env var: "anthropic" or "deepseek"
+# Model is set via LLM_MODEL env var, with per-agent overrides below.
+
+workspace:
+  path: src/workspace
+  max_file_size_kb: 200
+
+agents:
+  pm:
+    model: null                # null = use LLM_MODEL from env
+    max_tokens: 4096
+    temperature: 0.4
+  developer:
+    model: null
+    max_tokens: 8192
+    temperature: 0.2
+  reviewer:
+    model: null
+    max_tokens: 4096
+    temperature: 0.3
+  qa:
+    model: null
+    max_tokens: 4096
+    temperature: 0.2
+
+orchestrator:
+  max_review_loops: 2
+  max_qa_loops: 2
+  auto_approve: false
+
+logging:
+  level: INFO
+  file: logs/session.log
+  rich_tracebacks: true

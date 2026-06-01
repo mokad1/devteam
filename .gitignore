@@ -1,0 +1,37 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project — generated workspace output (keep .gitkeep)
+src/workspace/*
+!src/workspace/.gitkeep
+
+# Project — logs
+logs/*
+!logs/.gitkeep
+
+# pytest
+.pytest_cache/
